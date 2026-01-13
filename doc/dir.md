@@ -1,4 +1,6 @@
-tree bitcask.rs 
+# 项目目录结构
+
+```text
 bitcask.rs
 ├── bitcask.pdf
 ├── Cargo.lock
@@ -9,3 +11,4 @@ bitcask.rs
     └── main.rs
 
 2 directories, 6 files
+```
